@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prem Chapai</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background: #0f0f0f;
+            color: #eaeaea;
+            min-height: 100vh;
+        }
+
+        /* NAVBAR */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 60px;
+            border-bottom: 1px solid #222;
+        }
+
+        nav h1 {
+            color: #00e5ff;
+            font-size: 22px;
+            font-weight: 600;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #cfcfcf;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #00e5ff;
+        }
+
+        /* MAIN CARD */
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 60px 20px;
+        }
+
+        .card {
+            background: #1a1a1a;
+            border: 1px solid #00e5ff;
+            border-radius: 14px;
+            max-width: 720px;
+            width: 100%;
+            padding: 50px 40px;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            border: 3px solid #00e5ff;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+
+        .card h2 {
+            color: #00e5ff;
+            font-size: 30px;
+            margin-bottom: 8px;
+        }
+
+        .username {
+            font-size: 14px;
+            color: #aaa;
+            margin-bottom: 14px;
+        }
+
+        .role {
+            font-size: 14px;
+            color: #cfcfcf;
+            margin-bottom: 8px;
+        }
+
+        .location {
+            font-size: 13px;
+            color: #888;
+            margin-bottom: 25px;
+        }
+
+        .about {
+            font-size: 15px;
+            line-height: 1.8;
+            color: #d6d6d6;
+            margin-bottom: 20px;
+        }
+
+        .about span {
+            color: #00e5ff;
+            font-weight: 500;
+        }
+
+        /* SOCIAL ICONS */
+        .links {
+            margin-top: 30px;
+        }
+
+        .links a {
+            font-size: 22px;
+            color: #00e5ff;
+            margin: 0 14px;
+            transition: 0.3s;
+        }
+
+        .links a:hover {
+            color: #ffffff;
+            transform: translateY(-4px);
+            text-shadow: 0 0 8px #00e5ff;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 600px) {
+            nav {
+                padding: 20px;
+            }
+
+            .card {
+                padding: 40px 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <h1>Prem Prasad Chapai</h1>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Quotes</a></li>
+            <li><a href="#">Writing</a></li>
+        </ul>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <div class="container">
+        <div class="card">
+
+            <!-- PROFILE IMAGE -->
+<img src="https://media.licdn.com/dms/image/v2/D4D03AQFG8Eg-uWt_OA/profile-displayphoto-scale_400_400/B4DZsNAJqdIsAg-/0/1765449703616?e=1770249600&v=beta&t=CX5dLdiyW7bs7Cbhn4bUpsJOxXcq6m46lQx61TQDSAM" alt="Prem Chapai" class="profile-img">
+
+            <h2>Prem Prasad Chapai</h2>
+            <div class="username">@premchapai</div>
+
+            <div class="role">
+                Learner | Thinker | Aspiring Professional
+            </div>
+
+            <div class="location">
+                📍Kathmandu, Nepal
+            </div>
+
+            <p class="about">
+    This website is my <span>personal space</span> — where I share thoughts, reflections,
+    and ideas shaped by curiosity, discipline, and continuous learning.
+</p>
+
+<p class="about">
+    My interests include personal growth, technology, finance, and conversations that
+    encourage clearer thinking and better decisions.
+</p>
+
+
+         
+            <!-- SOCIAL LINKS -->
+            <div class="links">
+                <a href="mailto:premchapai9988@gmail.com" title="Email">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/prem-chapai-08a8a23a0/" target="_blank" title="LinkedIn">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+
+                <a href="https://api.whatsapp.com/send/?phone=9779821350341" target="_blank" title="WhatsApp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
